@@ -1,0 +1,36 @@
+15:55:49.228431 cameracaptured(CMCapture)[73] <Notice>: captureSession_transitionToSessionStatus: <X[752][com.apple.camera]> Running -> Stopping Running
+15:55:49.347363 cameracaptured(CMCapture)[73] <Notice>: captureSession_transitionToSessionStatus: <X[752][com.apple.camera]> Stopping Running -> Idle
+15:55:53.561781 cameracaptured(CMCapture)[73] <Notice>: captureSession_transitionToSessionStatus: <X[769][com.apple.camera]> Starting Running -> Running
+15:55:53.561792 cameracaptured(CMCapture)[73] <Notice>: captureSession_transitionToSessionStatus: <X[769][com.apple.camera]> Starting took 190.6ms
+15:56:06.216147 cameracaptured(CMCapture)[73] <Notice>: captureSession_transitionToSessionStatus: <X[769][com.apple.camera]> Running -> Stopping Running
+15:56:06.386177 cameracaptured(CMCapture)[73] <Notice>: captureSession_transitionToSessionStatus: <X[769][com.apple.camera]> Stopping Running -> Idle
+15:56:10.167577 cameracaptured(CMCapture)[73] <Notice>: captureSession_transitionToSessionStatus: <X[803][com.apple.camera]> Idle -> Starting Running
+15:56:10.305818 cameracaptured(CMCapture)[73] <Notice>: captureSession_transitionToSessionStatus: <X[803][com.apple.camera]> Starting Running -> Running
+15:56:10.305901 cameracaptured(CMCapture)[73] <Notice>: captureSession_transitionToSessionStatus: <X[803][com.apple.camera]> Starting took 200.2ms
+15:56:22.088607 cameracaptured(CMCapture)[73] <Notice>: captureSession_transitionToSessionStatus: <X[803][com.apple.camera]> Running -> Stopping Running
+15:56:22.336562 cameracaptured(CMCapture)[73] <Notice>: captureSession_transitionToSessionStatus: <X[803][com.apple.camera]> Stopping Running -> Idle
+15:56:26.807959 cameracaptured(CMCapture)[73] <Notice>: captureSession_transitionToSessionStatus: <X[824][com.apple.camera]> Starting Running -> Running
+15:56:26.807970 cameracaptured(CMCapture)[73] <Notice>: captureSession_transitionToSessionStatus: <X[824][com.apple.camera]> Starting took 378.8ms
+15:56:39.759172 cameracaptured(CMCapture)[73] <Notice>: captureSession_transitionToSessionStatus: <X[824][com.apple.camera]> Running -> Stopping Running
+15:56:39.903339 cameracaptured(CMCapture)[73] <Notice>: captureSession_transitionToSessionStatus: <X[824][com.apple.camera]> Stopping Running -> Idle
+15:56:43.989208 cameracaptured(CMCapture)[73] <Notice>: captureSession_transitionToSessionStatus: <X[832][com.apple.camera]> Starting Running -> Running
+15:56:43.989243 cameracaptured(CMCapture)[73] <Notice>: captureSession_transitionToSessionStatus: <X[832][com.apple.camera]> Starting took 184.2ms
+15:56:55.492278 cameracaptured(CMCapture)[73] <Notice>: captureSession_transitionToSessionStatus: <X[832][com.apple.camera]> Running -> Stopping Running
+15:56:55.644458 cameracaptured(CMCapture)[73] <Notice>: captureSession_transitionToSessionStatus: <X[832][com.apple.camera]> Stopping Running -> Idle
+15:56:59.628388 cameracaptured(CMCapture)[73] <Notice>: captureSession_transitionToSessionStatus: <X[834][com.apple.camera]> Idle -> Starting Running
+15:56:59.719103 cameracaptured(CMCapture)[73] <Notice>: captureSession_transitionToSessionStatus: <X[834][com.apple.camera]> Starting Running -> Running
+15:56:59.719163 cameracaptured(CMCapture)[73] <Notice>: captureSession_transitionToSessionStatus: <X[834][com.apple.camera]> Starting took 198.2ms
+15:57:49.055991 cameracaptured(CMCapture)[73] <Notice>: captureSession_transitionToSessionStatus: <X[834][com.apple.camera]> Running -> Stopping Running
+15:57:49.184179 cameracaptured(CMCapture)[73] <Notice>: captureSession_transitionToSessionStatus: <X[834][com.apple.camera]> Stopping Running -> Idle
+15:57:53.177874 cameracaptured(CMCapture)[73] <Notice>: captureSession_transitionToSessionStatus: <X[837][com.apple.camera]> Idle -> Starting Running
+15:57:53.258221 cameracaptured(CMCapture)[73] <Notice>: captureSession_transitionToSessionStatus: <X[837][com.apple.camera]> Starting Running -> Running
+15:57:53.258230 cameracaptured(CMCapture)[73] <Notice>: captureSession_transitionToSessionStatus: <X[837][com.apple.camera]> Starting took 204.6ms
+15:57:53.795246 audiomxd(AudioToolbox)[141] <Notice>:          RemoteIOServer.h:346   rio@X: IsInputMutedBecauseDeviceIsRemoteControlled(): 1 session: X
+15:58:08.298268 dtremotedisplayd[499] <Notice>: MediaStreamStopAction.invoke: asking MediaStreamManager to stop streams, using: StopRequest(stopAll: true, identifiers: nil).
+15:58:08.368251 cameracaptured(CMCapture)[73] <Notice>: -[BWFigVideoCaptureStream setBlackenFramesForContinuityDisplayConnected:]: [Back] The continuity display is not connected. Will stop blackening frames.
+15:58:08.368262 cameracaptured(CMCapture)[73] <Notice>: -[BWFigVideoCaptureStream setBlackenFramesForContinuityDisplayConnected:]: [BackTelephoto] The continuity display is not connected. Will stop blackening frames.
+15:58:08.399360 cameracaptured(CMCapture)[73] <Notice>: -[BWFigVideoCaptureStream setBlackenFramesForContinuityDisplayConnected:]: [BackSuperWide] The continuity display is not connected. Will stop blackening frames.
+15:58:08.399384 cameracaptured(CMCapture)[73] <Notice>: -[BWFigVideoCaptureStream setBlackenFramesForContinuityDisplayConnected:]: [BackSparseTimeOfFlight] The continuity display is not connected. Will stop blackening frame
+
+16
+ 

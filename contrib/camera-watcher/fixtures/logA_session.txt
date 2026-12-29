@@ -1,0 +1,27 @@
+Dec 28 15:48:22.815333 cameracaptured(CMCapture)[73] <Notice>: <<<< FigCaptureSession >>>> captureSession_updateSessionStateWithApplicationAndLayoutState: <X[597][com.apple.camera]> ClientStartedSession:1 Cam/Audio:1/1 bg:0 prewarming:0 micStolen:0 multitasking:0 pip:0 cameraStolen:0 pressured:0 int
+Dec 28 15:48:22.815353 cameracaptured(CMCapture)[73] <Notice>: <<<< FigCaptureSession >>>> captureSession_updateSessionRunningCondition_block_invoke: <X[597][com.apple.camera]> Handle clientRequested start:0 stop:0, clientStartedSession:1, shouldRun:1, shouldStop:0 sessionStatus:Idle, interruptionEr
+Dec 28 15:48:22.815435 cameracaptured(CMCapture)[73] <Notice>: <<<< FigCaptureSession >>>> captureSession_startRunningInternal: <X[597][com.apple.camera]> Start Session, sessionStatus: Idle, prewarming: 0
+Dec 28 15:48:22.815472 cameracaptured(CMCapture)[73] <Notice>: <<<< FigCaptureSession >>>> captureSession_transitionToSessionStatus: <X[597][com.apple.camera]> Idle -> Starting Running
+Dec 28 15:48:22.817793 cameracaptured(CMCapture)[73] <Notice>: <<<< FigCaptureSession >>>> captureSession_willStartRunning: <X[597][com.apple.camera]> Called
+Dec 28 15:48:22.817832 cameracaptured(CMCapture)[73] <Notice>: <<<< FigCaptureSessionObserver >>>> cso_handleCaptureSessionNotification: (X) received notification WillStartRunning: {
+Dec 28 15:48:22.817868 cameracaptured(CMCapture)[73] <Notice>: <<<< FigCaptureSession >>>> captureSession_postNotificationWithPayload_block_invoke: <X[597][com.apple.camera]> Posted notification WillStartRunning with payload {
+Dec 28 15:48:22.817886 cameracaptured(CMCapture)[73] <Notice>: <<<< FigCaptureSessionObserver >>>> -[FigCaptureSessionObservatory _setStatus:clientAuditToken:containsVideoSource:containsStillImageSink:containsMovieFileSink:forCaptureSession:]_block_invoke: (X) Notifying observers of session with sta
+Dec 28 15:48:23.183716 cameracaptured(CMCapture)[73] <Notice>: <<<< FigCaptureSession >>>> captureSession_transitionToSessionStatus: <X[597][com.apple.camera]> Starting Running -> Running
+Dec 28 15:48:23.185695 Camera(AVFCapture)[597] <Notice>: <<<< AVCaptureSession >>>> -[AVCaptureSession _setInterrupted:withReason:interruptor:]: (X) posting AVCaptureSessionInterruptionEndedNotification (reason: (null))
+Dec 28 15:48:23.185712 Camera(CameraUI)[597] <Notice>: [CAMCaptureEngine] AVCaptureSession interruption ended!
+Dec 28 15:48:23.187207 cameracaptured(CMCapture)[73] <Notice>: <<<< FigCaptureSessionObserver >>>> cso_handleCaptureSessionNotification: (X) received notification DidStartRunning: {
+Dec 28 15:48:23.187345 cameracaptured(CMCapture)[73] <Notice>: <<<< FigCaptureSessionObserver >>>> -[FigCaptureSessionObservatory _setStatus:clientAuditToken:containsVideoSource:containsStillImageSink:containsMovieFileSink:forCaptureSession:]_block_invoke: (X) Notifying observers of session with sta
+Dec 28 15:48:23.187412 cameracaptured(CMCapture)[73] <Notice>: <<<< FigCaptureSession >>>> captureSession_postNotificationWithPayload_block_invoke: <X[597][com.apple.camera]> Posted notification DidStartRunning with payload {
+Dec 28 15:48:23.439915 audiomxd(AudioToolbox)[141] <Notice>:          RemoteIOServer.h:346   rio@X: IsInputMutedBecauseDeviceIsRemoteControlled(): 1 session: X
+
+stream health lines in A:
+75
+Dec 28 15:48:23.079316 cameracaptured(CMCapture)[73] <Notice>: <<<< BWFigVideoCaptureStream >>>> -[BWFigVideoCaptureStream setBlackenFramesForContinuityDisplayConnected:]: [BackSparseTimeOfFlight] The continuity display 
+    SectionID = "<AVSpatialOverCaptureVideoPreviewLayer-1>";
+Dec 28 15:48:23.179464 cameracaptured(CMCapture)[73] <Notice>: <<<< FigCaptureSession >>>> captureSession_postNotificationWithPayload_block_invoke: <0x77ca69c000[597][com.apple.camera]> Posted notification PreviewFormatD
+    SectionID = "<AVSpatialOverCaptureVideoPreviewLayer-1>";
+Dec 28 15:48:23.183329 cameracaptured(CMCapture)[73] <Notice>: <<<< FigCaptureSession >>>> -[BWFigCaptureSession previewStitcherReadyForPrimaryCaptureRectUpdates:]: <0x77ca69c000[597][com.apple.camera]> Added to livePrev
+Dec 28 15:48:23.183391 cameracaptured(CMCapture)[73] <Notice>: <<<< BWImageQueueSinkNode >>>> -[BWImageQueueSinkNode renderSampleBuffer:forInput:]: <BWImageQueueSinkNode: 0x77c7f8c000> 'BWImageQueueSinkNode': Began recei
+Dec 28 15:48:23.183445 cameracaptured(CMCapture)[73] <Notice>: <<<< FigCaptureSession >>>> captureSession_postNotificationWithPayload_block_invoke: <0x77ca69c000[597][com.apple.camera]> Posted notification DidStartPrevie
+    SectionID = "<AVSpatialOverCaptureVideoPreviewLayer-1>";
+ 
